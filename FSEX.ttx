@@ -44947,28 +44947,28 @@
         </assembly></instructions>
     </TTGlyph>
 
-    <TTGlyph name="five" xMin="10" yMin="0" xMax="70" yMax="90">
+    <TTGlyph name="five" xMin="10" yMin="-20" xMax="70" yMax="70">
       <contour>
-        <pt x="70" y="20" on="1"/>
-        <pt x="60" y="20" on="1"/>
-        <pt x="60" y="10" on="1"/>
-        <pt x="50" y="10" on="1"/>
+        <pt x="50" y="-20" on="1"/>
+        <pt x="10" y="-20" on="1"/>
+        <pt x="10" y="-10" on="1"/>
+        <pt x="40" y="-10" on="1"/>
+        <pt x="40" y="0" on="1"/>
         <pt x="50" y="0" on="1"/>
-        <pt x="10" y="0" on="1"/>
-        <pt x="10" y="10" on="1"/>
-        <pt x="40" y="10" on="1"/>
-        <pt x="40" y="20" on="1"/>
         <pt x="50" y="20" on="1"/>
-        <pt x="50" y="40" on="1"/>
-        <pt x="10" y="40" on="1"/>
-        <pt x="10" y="90" on="1"/>
-        <pt x="70" y="90" on="1"/>
-        <pt x="70" y="80" on="1"/>
-        <pt x="30" y="80" on="1"/>
-        <pt x="30" y="50" on="1"/>
-        <pt x="60" y="50" on="1"/>
-        <pt x="60" y="40" on="1"/>
-        <pt x="70" y="40" on="1"/>
+        <pt x="10" y="20" on="1"/>
+        <pt x="10" y="70" on="1"/>
+        <pt x="70" y="70" on="1"/>
+        <pt x="70" y="60" on="1"/>
+        <pt x="30" y="60" on="1"/>
+        <pt x="30" y="30" on="1"/>
+        <pt x="60" y="30" on="1"/>
+        <pt x="60" y="20" on="1"/>
+        <pt x="70" y="20" on="1"/>
+        <pt x="70" y="0" on="1"/>
+        <pt x="60" y="0" on="1"/>
+        <pt x="60" y="-10" on="1"/>
+        <pt x="50" y="-10" on="1"/>
       </contour>
       <instructions><assembly>
         </assembly></instructions>
@@ -51240,34 +51240,34 @@
         </assembly></instructions>
     </TTGlyph>
 
-    <TTGlyph name="nine" xMin="10" yMin="0" xMax="70" yMax="90">
+    <TTGlyph name="nine" xMin="10" yMin="-20" xMax="70" yMax="70">
       <contour>
-        <pt x="70" y="30" on="1"/>
-        <pt x="60" y="30" on="1"/>
-        <pt x="60" y="20" on="1"/>
-        <pt x="50" y="20" on="1"/>
-        <pt x="50" y="0" on="1"/>
-        <pt x="20" y="0" on="1"/>
+        <pt x="50" y="-20" on="1"/>
+        <pt x="20" y="-20" on="1"/>
+        <pt x="20" y="-10" on="1"/>
+        <pt x="30" y="-10" on="1"/>
+        <pt x="30" y="0" on="1"/>
+        <pt x="40" y="0" on="1"/>
+        <pt x="40" y="10" on="1"/>
         <pt x="20" y="10" on="1"/>
-        <pt x="30" y="10" on="1"/>
-        <pt x="30" y="20" on="1"/>
-        <pt x="40" y="20" on="1"/>
-        <pt x="40" y="30" on="1"/>
-        <pt x="20" y="30" on="1"/>
-        <pt x="20" y="40" on="1"/>
-        <pt x="10" y="40" on="1"/>
-        <pt x="10" y="80" on="1"/>
-        <pt x="20" y="80" on="1"/>
-        <pt x="20" y="90" on="1"/>
-        <pt x="60" y="90" on="1"/>
-        <pt x="60" y="80" on="1"/>
-        <pt x="70" y="80" on="1"/>
+        <pt x="20" y="20" on="1"/>
+        <pt x="10" y="20" on="1"/>
+        <pt x="10" y="60" on="1"/>
+        <pt x="20" y="60" on="1"/>
+        <pt x="20" y="70" on="1"/>
+        <pt x="60" y="70" on="1"/>
+        <pt x="60" y="60" on="1"/>
+        <pt x="70" y="60" on="1"/>
+        <pt x="70" y="10" on="1"/>
+        <pt x="60" y="10" on="1"/>
+        <pt x="60" y="0" on="1"/>
+        <pt x="50" y="0" on="1"/>
       </contour>
       <contour>
-        <pt x="50" y="40" on="1"/>
-        <pt x="50" y="80" on="1"/>
-        <pt x="30" y="80" on="1"/>
-        <pt x="30" y="40" on="1"/>
+        <pt x="50" y="20" on="1"/>
+        <pt x="50" y="60" on="1"/>
+        <pt x="30" y="60" on="1"/>
+        <pt x="30" y="20" on="1"/>
       </contour>
       <instructions><assembly>
         </assembly></instructions>
@@ -52460,18 +52460,18 @@
         </assembly></instructions>
     </TTGlyph>
 
-    <TTGlyph name="one" xMin="10" yMin="0" xMax="60" yMax="90">
+    <TTGlyph name="one" xMin="10" yMin="0" xMax="60" yMax="70">
       <contour>
         <pt x="60" y="0" on="1"/>
         <pt x="40" y="0" on="1"/>
+        <pt x="40" y="40" on="1"/>
+        <pt x="10" y="40" on="1"/>
+        <pt x="10" y="50" on="1"/>
+        <pt x="30" y="50" on="1"/>
+        <pt x="30" y="60" on="1"/>
         <pt x="40" y="60" on="1"/>
-        <pt x="10" y="60" on="1"/>
-        <pt x="10" y="70" on="1"/>
-        <pt x="30" y="70" on="1"/>
-        <pt x="30" y="80" on="1"/>
-        <pt x="40" y="80" on="1"/>
-        <pt x="40" y="90" on="1"/>
-        <pt x="60" y="90" on="1"/>
+        <pt x="40" y="70" on="1"/>
+        <pt x="60" y="70" on="1"/>
       </contour>
       <instructions><assembly>
         </assembly></instructions>
@@ -56270,26 +56270,26 @@
         </assembly></instructions>
     </TTGlyph>
 
-    <TTGlyph name="seven" xMin="10" yMin="0" xMax="70" yMax="90">
+    <TTGlyph name="seven" xMin="10" yMin="-20" xMax="70" yMax="70">
       <contour>
-        <pt x="70" y="70" on="1"/>
-        <pt x="60" y="70" on="1"/>
-        <pt x="60" y="50" on="1"/>
-        <pt x="50" y="50" on="1"/>
-        <pt x="50" y="30" on="1"/>
-        <pt x="40" y="30" on="1"/>
-        <pt x="40" y="0" on="1"/>
-        <pt x="20" y="0" on="1"/>
-        <pt x="20" y="30" on="1"/>
+        <pt x="40" y="-20" on="1"/>
+        <pt x="20" y="-20" on="1"/>
+        <pt x="20" y="10" on="1"/>
+        <pt x="30" y="10" on="1"/>
         <pt x="30" y="30" on="1"/>
-        <pt x="30" y="50" on="1"/>
+        <pt x="40" y="30" on="1"/>
         <pt x="40" y="50" on="1"/>
-        <pt x="40" y="70" on="1"/>
-        <pt x="50" y="70" on="1"/>
-        <pt x="50" y="80" on="1"/>
-        <pt x="10" y="80" on="1"/>
-        <pt x="10" y="90" on="1"/>
-        <pt x="70" y="90" on="1"/>
+        <pt x="50" y="50" on="1"/>
+        <pt x="50" y="60" on="1"/>
+        <pt x="10" y="60" on="1"/>
+        <pt x="10" y="70" on="1"/>
+        <pt x="70" y="70" on="1"/>
+        <pt x="70" y="50" on="1"/>
+        <pt x="60" y="50" on="1"/>
+        <pt x="60" y="30" on="1"/>
+        <pt x="50" y="30" on="1"/>
+        <pt x="50" y="10" on="1"/>
+        <pt x="40" y="10" on="1"/>
       </contour>
       <instructions><assembly>
         </assembly></instructions>
@@ -58360,36 +58360,36 @@
         </assembly></instructions>
     </TTGlyph>
 
-    <TTGlyph name="three" xMin="10" yMin="0" xMax="70" yMax="90">
+    <TTGlyph name="three" xMin="10" yMin="-20" xMax="70" yMax="70">
       <contour>
-        <pt x="70" y="10" on="1"/>
-        <pt x="60" y="10" on="1"/>
-        <pt x="60" y="0" on="1"/>
-        <pt x="20" y="0" on="1"/>
-        <pt x="20" y="10" on="1"/>
+        <pt x="60" y="-20" on="1"/>
+        <pt x="20" y="-20" on="1"/>
+        <pt x="20" y="-10" on="1"/>
+        <pt x="10" y="-10" on="1"/>
         <pt x="10" y="10" on="1"/>
-        <pt x="10" y="30" on="1"/>
-        <pt x="30" y="30" on="1"/>
         <pt x="30" y="10" on="1"/>
-        <pt x="50" y="10" on="1"/>
-        <pt x="50" y="40" on="1"/>
-        <pt x="30" y="40" on="1"/>
-        <pt x="30" y="50" on="1"/>
-        <pt x="50" y="50" on="1"/>
-        <pt x="50" y="80" on="1"/>
-        <pt x="30" y="80" on="1"/>
+        <pt x="30" y="-10" on="1"/>
+        <pt x="50" y="-10" on="1"/>
+        <pt x="50" y="20" on="1"/>
+        <pt x="30" y="20" on="1"/>
+        <pt x="30" y="30" on="1"/>
+        <pt x="50" y="30" on="1"/>
+        <pt x="50" y="60" on="1"/>
         <pt x="30" y="60" on="1"/>
+        <pt x="30" y="40" on="1"/>
+        <pt x="10" y="40" on="1"/>
         <pt x="10" y="60" on="1"/>
-        <pt x="10" y="80" on="1"/>
-        <pt x="20" y="80" on="1"/>
-        <pt x="20" y="90" on="1"/>
-        <pt x="60" y="90" on="1"/>
-        <pt x="60" y="80" on="1"/>
-        <pt x="70" y="80" on="1"/>
-        <pt x="70" y="50" on="1"/>
-        <pt x="60" y="50" on="1"/>
-        <pt x="60" y="40" on="1"/>
-        <pt x="70" y="40" on="1"/>
+        <pt x="20" y="60" on="1"/>
+        <pt x="20" y="70" on="1"/>
+        <pt x="60" y="70" on="1"/>
+        <pt x="60" y="60" on="1"/>
+        <pt x="70" y="60" on="1"/>
+        <pt x="70" y="30" on="1"/>
+        <pt x="60" y="30" on="1"/>
+        <pt x="60" y="20" on="1"/>
+        <pt x="70" y="20" on="1"/>
+        <pt x="70" y="-10" on="1"/>
+        <pt x="60" y="-10" on="1"/>
       </contour>
       <instructions><assembly>
         </assembly></instructions>
@@ -59010,7 +59010,7 @@
         </assembly></instructions>
     </TTGlyph>
 
-    <TTGlyph name="two" xMin="10" yMin="0" xMax="70" yMax="90">
+    <TTGlyph name="two" xMin="10" yMin="0" xMax="70" yMax="70">
       <contour>
         <pt x="70" y="0" on="1"/>
         <pt x="10" y="0" on="1"/>
@@ -59019,24 +59019,20 @@
         <pt x="20" y="30" on="1"/>
         <pt x="30" y="30" on="1"/>
         <pt x="30" y="40" on="1"/>
-        <pt x="40" y="40" on="1"/>
-        <pt x="40" y="50" on="1"/>
-        <pt x="50" y="50" on="1"/>
-        <pt x="50" y="80" on="1"/>
-        <pt x="30" y="80" on="1"/>
-        <pt x="30" y="60" on="1"/>
-        <pt x="10" y="60" on="1"/>
-        <pt x="10" y="80" on="1"/>
-        <pt x="20" y="80" on="1"/>
-        <pt x="20" y="90" on="1"/>
-        <pt x="60" y="90" on="1"/>
-        <pt x="60" y="80" on="1"/>
-        <pt x="70" y="80" on="1"/>
-        <pt x="70" y="50" on="1"/>
-        <pt x="60" y="50" on="1"/>
-        <pt x="60" y="40" on="1"/>
         <pt x="50" y="40" on="1"/>
-        <pt x="50" y="30" on="1"/>
+        <pt x="50" y="60" on="1"/>
+        <pt x="30" y="60" on="1"/>
+        <pt x="30" y="50" on="1"/>
+        <pt x="10" y="50" on="1"/>
+        <pt x="10" y="60" on="1"/>
+        <pt x="20" y="60" on="1"/>
+        <pt x="20" y="70" on="1"/>
+        <pt x="60" y="70" on="1"/>
+        <pt x="60" y="60" on="1"/>
+        <pt x="70" y="60" on="1"/>
+        <pt x="70" y="40" on="1"/>
+        <pt x="60" y="40" on="1"/>
+        <pt x="60" y="30" on="1"/>
         <pt x="40" y="30" on="1"/>
         <pt x="40" y="20" on="1"/>
         <pt x="30" y="20" on="1"/>
@@ -257973,34 +257969,36 @@
         </assembly></instructions>
     </TTGlyph>
 
-    <TTGlyph name="zero" xMin="10" yMin="0" xMax="70" yMax="90">
+    <TTGlyph name="zero" xMin="10" yMin="0" xMax="70" yMax="70">
       <contour>
-        <pt x="70" y="10" on="1"/>
-        <pt x="60" y="10" on="1"/>
         <pt x="60" y="0" on="1"/>
         <pt x="20" y="0" on="1"/>
         <pt x="20" y="10" on="1"/>
         <pt x="10" y="10" on="1"/>
-        <pt x="10" y="80" on="1"/>
-        <pt x="20" y="80" on="1"/>
-        <pt x="20" y="90" on="1"/>
-        <pt x="60" y="90" on="1"/>
-        <pt x="60" y="80" on="1"/>
-        <pt x="70" y="80" on="1"/>
+        <pt x="10" y="60" on="1"/>
+        <pt x="20" y="60" on="1"/>
+        <pt x="20" y="70" on="1"/>
+        <pt x="60" y="70" on="1"/>
+        <pt x="60" y="60" on="1"/>
+        <pt x="70" y="60" on="1"/>
+        <pt x="70" y="10" on="1"/>
+        <pt x="60" y="10" on="1"/>
       </contour>
       <contour>
         <pt x="50" y="10" on="1"/>
-        <pt x="50" y="50" on="1"/>
-        <pt x="40" y="50" on="1"/>
-        <pt x="40" y="70" on="1"/>
-        <pt x="50" y="70" on="1"/>
-        <pt x="50" y="80" on="1"/>
-        <pt x="30" y="80" on="1"/>
-        <pt x="30" y="40" on="1"/>
-        <pt x="40" y="40" on="1"/>
+        <pt x="50" y="30" on="1"/>
+        <pt x="40" y="30" on="1"/>
         <pt x="40" y="20" on="1"/>
         <pt x="30" y="20" on="1"/>
         <pt x="30" y="10" on="1"/>
+      </contour>
+      <contour>
+        <pt x="40" y="40" on="1"/>
+        <pt x="40" y="50" on="1"/>
+        <pt x="50" y="50" on="1"/>
+        <pt x="50" y="60" on="1"/>
+        <pt x="30" y="60" on="1"/>
+        <pt x="30" y="40" on="1"/>
       </contour>
       <instructions><assembly>
         </assembly></instructions>
