@@ -66,6 +66,23 @@ in good old days, you know.
 Update from the AI age (2026): the folder `fsexedit` contains a simple vibecoded slop in Rust
 that allows to edit and create individual glyphs and ligatures.
 
+To edit many glyphs at once in any pixel editor, `tools/fsexsheet.py` (Python 3,
+no dependencies) draws them all on one PNG at 1 image pixel per font pixel and
+writes the edits back into `FSEX.ttx`:
+
+    python3 tools/fsexsheet.py export -o sheet.png              # everything
+    python3 tools/fsexsheet.py export -o sheet.png --range 0020-007F --range 2500-257F
+    # ...edit sheet.png: black = ink, anything else = empty...
+    python3 tools/fsexsheet.py import -i sheet.png --dry-run    # list changed glyphs
+    python3 tools/fsexsheet.py import -i sheet.png              # update FSEX.ttx
+
+Each row holds 32 code points, labelled with the first one in hex. Hatched
+slots are unmapped code points, grey is outside the advance width or below
+the descent, and yellow marks the few glyphs with curves (editing one turns it
+into pixels). Glyphs without a code point (alternates, ligature parts) come
+last, labelled by glyph id. Only glyphs whose pixels changed are rewritten,
+and the advance widths stay as they are.
+
 The supported programming ligatures are listed in the `ligatures.txt` file.
 
 To create a TTF file from TTX XML, just run `ttx -f FSEX.ttx`
